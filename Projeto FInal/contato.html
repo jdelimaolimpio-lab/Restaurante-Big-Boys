@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Reservas e eventos | Restaurante Big Boys</title>
+        <link rel="icon" href="IMG/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="brand" href="index.html"><img src="IMG/logo.png" alt="Logo Big Boys com três personagens e lettering bordô, sem fundo" width="150" height="85"></a>
+            <h1>Reservas e eventos</h1>
+            <nav class="site-nav"><a href="index.html">Início</a><a href="sobre.html">Sobre</a><a href="catalogo.html">Cardápio</a><a href="galeria.html">Galeria</a><a href="contato.html" aria-current="page">Reservas</a></nav>
+        </header>
+        <main>
+            <h2>Vamos guardar um lugar para você?</h2>
+            <p>Conte para a gente sobre sua mesa ou evento. Entraremos em contato para confirmar.</p>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Seus dados</legend>
+                    <label for="nome"> Nome completo</label>
+                    <input type="text" id="nome" name="nome" minlength="3" required>
+                    <label for="email"> E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="telefone"> Celular / WhatsApp</label>
+                    <input type="tel" id="telefone" name="telefone" pattern="\(?[0-9]{2}\)?[ ]?[0-9]{4,5}-?[0-9]{4}" title="Digite o DDD e o telefone. Exemplo: (11) 91234-5678" placeholder="(11) 91234-5678" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Detalhes da reserva</legend>
+                    <p>Tipo de reserva</p>
+                    <input type="radio" id="mesa" name="tipo" value="mesa" required>
+                    <label for="mesa"> Mesa comum</label>
+                    <input type="radio" id="aniversario" name="tipo" value="aniversario">
+                    <label for="aniversario"> Aniversário</label>
+                    <input type="radio" id="corporativo" name="tipo" value="corporativo">
+                    <label for="corporativo"> Evento corporativo</label>
+                    <p>O que você gostaria de incluir?</p>
+                    <input type="checkbox" id="externa" name="extras" value="externa">
+                    <label for="externa"> Área externa</label>
+                    <input type="checkbox" id="vegetariana" name="extras" value="vegetariana">
+                    <label for="vegetariana"> Opção vegetariana</label>
+                    <input type="checkbox" id="bolo" name="extras" value="bolo">
+                    <label for="bolo"> Bolo</label>
+                    <p>
+                        <label for="pessoas"> Quantidade de pessoas</label>
+                        <select id="pessoas" name="pessoas" required>
+                            <option value=""> Escolha uma opção</option>
+                            <option>1–2 pessoas</option>
+                            <option>3–4 pessoas</option>
+                            <option>5–8 pessoas</option>
+                            <option>9–15 pessoas</option>
+                            <option>Mais de 15</option>
+                        </select>
+</p>
+                    <label for="arquivo"> Convite ou logo do evento (opcional)</label>
+                    <input type="file" id="arquivo" name="arquivo" accept=".pdf,.png,.jpeg,.jpg">
+                    <label for="mensagem"> Observações</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Data desejada, ocasião e outros detalhes"></textarea>
+                    <input type="checkbox" id="termos" name="termos" required>
+                    <label for="termos"> Concordo em ser contatado para confirmar a reserva.</label>
+                </fieldset>
+                <button type="submit"> Solicitar reserva</button>
+                <button type="reset"> Limpar formulário</button>
+            </form>
+            <p>Prefere falar diretamente? <a href="tel:+551130304040">Ligue para (11) 3030-4040</a>.</p>
+        </main>
+        <footer>
+            <p>© 2026 Restaurante Big Boys · Rua das Brasas, 120, Vila Madalena, São Paulo – SP</p>
+            <p><a href="mailto:contato@bigboys.com.br">contato@bigboys.com.br</a> · <a href="https://wa.me/5511999994040" target="_blank" rel="noopener">WhatsApp</a></p>
+        </footer>
+    </body>
+</html>

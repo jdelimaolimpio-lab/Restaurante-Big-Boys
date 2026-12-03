@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Big Boys</title>
+  <rect width="360" height="110" rx="18" fill="#F2F0DF" />
+  <g fill="#7B1E3A">
+    <circle cx="48" cy="35" r="21" />
+    <circle cx="94" cy="35" r="21" />
+    <circle cx="140" cy="35" r="21" />
+  </g>
+  <g fill="#202126">
+    <path d="M22 37h52v7H22zm46-3 8 3-8 4zm-14-1h8v4h-8zm-23 0h8v4h-8z" />
+    <path d="M68 37h52v7H68zm46-3 8 3-8 4zm-14-1h8v4h-8zm-23 0h8v4h-8z" />
+    <path d="M114 37h52v7h-52zm46-3 8 3-8 4zm-14-1h8v4h-8zm-23 0h8v4h-8z" />
+  </g>
+  <text x="177" y="71" fill="#7B1E3A" font-family="Arial,sans-serif" font-size="34" font-weight="900">BIG BOYS</text>
+</svg>
